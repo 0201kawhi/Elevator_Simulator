@@ -36,7 +36,7 @@
 
 ```bash
 # 編譯 Server 端
-g++ -std=c++11 -pthread server_v2.cpp -o server
+g++ -std=c++11 -pthread server.cpp -o server
 
 # 編譯 Client 端
 g++ -std=c++11 client.cpp -o client
